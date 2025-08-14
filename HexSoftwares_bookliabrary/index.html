@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Book Library</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <ul class="navbar">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#library" class="nav-link">Library</a></li>
+      <li><a href="#read-history" class="nav-link">Read History</a></li>
+    </ul>
+  </nav>
+
+  <section id="home">
+    <h1>Welcome to Your Book Library</h1>
+  </section>
+
+  <section id="library">
+    <h2>Library</h2>
+
+    <div class="filters">
+      <input type="text" id="search" placeholder="Search by title or author" />
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="fiction">Fiction</option>
+        <option value="nonfiction">Non-Fiction</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+        <!-- add more categories as needed -->
+      </select>
+    </div>
+
+    <div id="bookList" class="book-list">
+      <!-- Books will be dynamically inserted here -->
+    </div>
+  </section>
+
+  <section id="read-history">
+    <h2>Read History</h2>
+    <ul id="historyList">
+      <!-- Read books history will appear here -->
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

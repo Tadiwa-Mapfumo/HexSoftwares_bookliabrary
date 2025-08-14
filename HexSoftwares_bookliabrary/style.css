@@ -1,0 +1,137 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #eee;
+  padding-top: 60px;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #1a1a1a;
+  box-shadow: 0 2px 5px rgba(255, 0, 0, 0.7);
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.navbar li {
+  margin: 0 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #ff0000;
+  font-weight: bold;
+  padding: 15px 10px;
+  display: inline-block;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: white;
+  border-radius: 5px;
+}
+
+/* Filters */
+.filters {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+#search,
+#categoryFilter {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  width: 200px;
+}
+
+/* Book List */
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Book Card */
+.book-card {
+  background-color: #1e1e1e;
+  border: 1px solid #ff0000;
+  border-radius: 8px;
+  padding: 15px;
+  width: 180px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ff0000;
+}
+
+.book-title {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.book-author,
+.book-category {
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+/* Read History */
+#read-history {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+#historyList {
+  list-style: none;
+  padding-left: 0;
+}
+
+#historyList li {
+  background-color: #1e1e1e;
+  border: 1px solid #ff0000;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 8px 0;
+  color: #ccc;
+  font-style: italic;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
